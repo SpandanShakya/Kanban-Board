@@ -1,0 +1,111 @@
+[
+  {
+    "ContainingType": "KanbanBoardApi.Controllers.KanbanBoardController",
+    "Method": "GetTasks",
+    "RelativePath": "api/KanbanBoard",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": [
+      {
+        "Type": "System.Collections.Generic.List\u00601[[KanbanBoardApi.ProjectTask, KanbanBoardApi, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "KanbanBoardApi.Controllers.KanbanBoardController",
+    "Method": "AddTask",
+    "RelativePath": "api/KanbanBoard",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "newTask",
+        "Type": "KanbanBoardApi.ProjectTask",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "KanbanBoardApi.ProjectTask",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "KanbanBoardApi.Controllers.KanbanBoardController",
+    "Method": "GetTaskById",
+    "RelativePath": "api/KanbanBoard/{TaskId}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "TaskId",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "KanbanBoardApi.ProjectTask",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "KanbanBoardApi.Controllers.KanbanBoardController",
+    "Method": "UpdateTask",
+    "RelativePath": "api/KanbanBoard/{TaskId}",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "TaskId",
+        "Type": "System.Int32",
+        "IsRequired": true
+      },
+      {
+        "Name": "updatedTask",
+        "Type": "KanbanBoardApi.ProjectTask",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "KanbanBoardApi.Controllers.KanbanBoardController",
+    "Method": "DeleteTask",
+    "RelativePath": "api/KanbanBoard/{TaskId}",
+    "HttpMethod": "DELETE",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "TaskId",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  }
+]

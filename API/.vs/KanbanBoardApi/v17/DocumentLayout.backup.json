@@ -1,0 +1,69 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\shaky\\Desktop\\Kanban-Board\\API\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{48314D48-8908-4050-AFA5-A0BF852B44C1}|KanbanBoardApi.csproj|c:\\users\\shaky\\desktop\\kanban-board\\api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{48314D48-8908-4050-AFA5-A0BF852B44C1}|KanbanBoardApi.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{48314D48-8908-4050-AFA5-A0BF852B44C1}|KanbanBoardApi.csproj|c:\\users\\shaky\\desktop\\kanban-board\\api\\projecttask.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{48314D48-8908-4050-AFA5-A0BF852B44C1}|KanbanBoardApi.csproj|solutionrelative:projecttask.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{48314D48-8908-4050-AFA5-A0BF852B44C1}|KanbanBoardApi.csproj|c:\\users\\shaky\\desktop\\kanban-board\\api\\controllers\\kanbanboardcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{48314D48-8908-4050-AFA5-A0BF852B44C1}|KanbanBoardApi.csproj|solutionrelative:controllers\\kanbanboardcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "KanbanBoardController.cs",
+              "DocumentMoniker": "C:\\Users\\shaky\\Desktop\\Kanban-Board\\API\\Controllers\\KanbanBoardController.cs",
+              "RelativeDocumentMoniker": "Controllers\\KanbanBoardController.cs",
+              "ToolTip": "C:\\Users\\shaky\\Desktop\\Kanban-Board\\API\\Controllers\\KanbanBoardController.cs",
+              "RelativeToolTip": "Controllers\\KanbanBoardController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-21T11:38:59.986Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ProjectTask.cs",
+              "DocumentMoniker": "C:\\Users\\shaky\\Desktop\\Kanban-Board\\API\\ProjectTask.cs",
+              "RelativeDocumentMoniker": "ProjectTask.cs",
+              "ToolTip": "C:\\Users\\shaky\\Desktop\\Kanban-Board\\API\\ProjectTask.cs",
+              "RelativeToolTip": "ProjectTask.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-21T08:01:27.341Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\shaky\\Desktop\\Kanban-Board\\API\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\shaky\\Desktop\\Kanban-Board\\API\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAABYAAAAAAAAAAAAQwAcAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-21T09:45:01.654Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

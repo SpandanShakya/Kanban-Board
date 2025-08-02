@@ -1,0 +1,6 @@
+@KanbanBoardApi_HostAddress = http://localhost:5017
+
+GET {{KanbanBoardApi_HostAddress}}/KanbanBoard/
+Accept: application/json
+
+###
